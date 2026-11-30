@@ -40,7 +40,6 @@ Electrum is a lightweight Bitcoin wallet.
    cmdline
    ssl
    merchant
-   watchtower
    swapserver
    jsonrpc
 
